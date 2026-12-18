@@ -9,6 +9,14 @@
 # production
 /build
 
+# secrets, local data, build output (unanchored: also match in subfolders)
+.env
+.env.*
+!.env.example
+*.sqlite
+*.db
+dist/
+
 # misc
 .DS_Store
 .env.local
