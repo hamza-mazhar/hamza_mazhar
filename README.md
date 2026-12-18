@@ -20,4 +20,4 @@ GitHub Pages, from the `main` branch, root folder.
 
 ## Licence
 
-MIT for the code and text. The layout is modelled on [brittanychiang.com](https://brittanychiang.com); the code and text here are original. Inter is licensed under the SIL Open Font License (`assets/fonts/OFL.txt`).
+MIT for the code and text.
